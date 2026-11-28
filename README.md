@@ -6,7 +6,7 @@ Aplikasi ini merupakan hasil pengembangan dari prototype PHP Native menjadi Lara
 
 Source code versi PHP Native tetap tersedia pada branch `main`, termasuk `src/index.php`, `src/database.sql`, dan folder `prototype/`.
 
-Demo online untuk tugas Operation Go-Live dapat diakses melalui: **[URL WEBSITE LIVE]**.
+Demo online untuk tugas Operation Go-Live dapat diakses melalui: **[https://garudahub-production-5b2bdf22.up.railway.app]**.
 
 > **Catatan:** Proyek ini ditujukan untuk keperluan pembelajaran dan pengujian. Seluruh akun dan informasi bawaan merupakan data simulasi. Jangan menggunakan data pribadi ataupun password yang sebenarnya.
 
